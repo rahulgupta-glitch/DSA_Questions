@@ -1,23 +1,21 @@
 class Solution {
-    private boolean isSelfDividingNo(int num){
-        int n=num;
-        while(n>0){
-            int digit=n%10;
-            if(digit==0) return false;
-            if(num%digit!=0){
-                return false;
-            }
-            n/=10;
-        }
-        return true;
-    }
     public List<Integer> selfDividingNumbers(int left, int right) {
-        List<Integer> result = new ArrayList<>();
+        ArrayList<Integer> list= new ArrayList<>();
         for(int i=left;i<=right;i++){
-            if(isSelfDividingNo(i)){
-                result.add(i);
-            } 
+            int num=i;
+            boolean ans=true;
+            while(num>0){
+                int digit=num%10;
+                if(digit==0 || i%digit!=0){
+                    ans=false;
+                    break;
+                }
+                num/=10;
+            }
+            if(ans){
+                list.add(i);
+            }
         }
-        return result;
+        return list;
     }
 }
