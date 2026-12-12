@@ -173,6 +173,7 @@
 | [0051-n-queens](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0066-plus-one) |
 | [0079-word-search](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0079-word-search) |
+| [0118-pascals-triangle](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0118-pascals-triangle) |
 | [0164-maximum-gap](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0189-rotate-array) |
@@ -439,4 +440,8 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0164-maximum-gap) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
