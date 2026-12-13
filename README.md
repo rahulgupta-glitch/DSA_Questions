@@ -165,6 +165,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0027-remove-element](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0027-remove-element) |
 | [0037-sudoku-solver](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0039-combination-sum) |
@@ -309,6 +310,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0098-validate-binary-search-tree](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0658-find-k-closest-elements](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0658-find-k-closest-elements) |
@@ -338,6 +340,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/rahulgupta-glitch/DSA_Questions/tree/master/0324-wiggle-sort-ii) |
 ## Heap (Priority Queue)
